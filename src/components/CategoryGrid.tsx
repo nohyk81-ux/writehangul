@@ -58,7 +58,7 @@ export default function CategoryGrid() {
                 {cat.icon}
               </div>
               <h3 className="font-bold text-muk text-xs leading-tight mb-1">{cat.title}</h3>
-              <p className="text-[10px] text-muk/50 mt-auto">{cat.count} sheets</p>
+              <p className="text-[10px] text-muk/50 mt-auto">{cat.count} words</p>
             </button>
           ))}
         </div>

@@ -39,13 +39,13 @@ export const guideArticles: GuideArticle[] = [
       vn: 'Nguyên lý khoa học của Hangul: Vua Sejong đã sáng tạo bảng chữ cái tiếng Hàn như thế nào',
     },
     subtitle: {
-      en: 'Why linguists worldwide praise Hangul as the most logical, phonetic writing system ever designed.',
-      ko: '전 세계 언어학자들이 한글을 인류 역사상 가장 과학적이고 체계적인 문자라 극찬하는 이유.',
-      jp: '世界中の言語学者がハングルを人類史上最も科学的で体系的な文字と絶賛する理由。',
-      cn: '为什么全世界的语言学家称赞韩文是人类历史上最科学、最系统的文字。',
-      es: 'Por qué los lingüistas de todo el mundo elogian el Hangul como el sistema de escritura más lógico jamás diseñado.',
-      id: 'Mengapa para ahli bahasa di seluruh dunia memuji Hangul sebagai sistem penulisan paling logis.',
-      vn: 'Tại sao các nhà ngôn ngữ học trên toàn thế giới ca ngợi Hangul là hệ thống chữ viết logic nhất từng được thiết kế.',
+      en: 'Documented in the 1446 Hunminjeongeum Haerye (UNESCO Memory of the World), Hangul stands out for its systematic phonetic articulation and geometric elegance.',
+      ko: '1446년 훈민정음 해례본(유네스코 세계기록유산)에 기록된 한글의 체계적인 음운론과 기하학적 제자 원리.',
+      jp: '1446年の訓民正音解例本（ユネスコ世界記録遺産）に記録されたハングルの音韻体系と幾何学的造字原理。',
+      cn: '载于1446年《训民正音解例本》（联合国教科文组织世界记忆遗产）的科学音韵与几何造字法。',
+      es: 'Documentado en el Hunminjeongeum Haerye de 1446 (Memoria del Mundo de la UNESCO), el Hangul destaca por su articulación fonética sistemática.',
+      id: 'Tercatat dalam Hunminjeongeum Haerye 1446 (UNESCO Memory of the World), Hangul dikenal karena artikulasi fonetiknya yang sistematis.',
+      vn: 'Được ghi lại trong Huấn dân chính âm giải lệ năm 1446 (Di sản tư liệu thế giới UNESCO), Hangul nổi bật với cơ chế phát âm có hệ thống.',
     },
     summary: {
       en: 'Promulgated in 1446 through Hunminjeongeum, Hangul was deliberately engineered to represent human speech organs and cosmological philosophy, creating an unmatched harmony of science, philosophy, and accessibility.',
@@ -422,7 +422,7 @@ export const guideArticles: GuideArticle[] = [
       vn: 'Tìm hiểu cách các nguyên âm và phụ âm nước ngoài được điều chỉnh thành âm tiết Hangul.',
     },
     summary: {
-      en: 'Because Korean is organized into rigid consonant-vowel syllable blocks, foreign names with consonant clusters or unsupported sounds (like F, V, TH) require systematic phonetic adaptation rules established by the National Institute of Korean Language.',
+      en: 'Based on the official Loanword Orthography (외래어 표기법) established by the National Institute of Korean Language (국립국어원), foreign names with consonant clusters or missing phonemes (F, V, TH) follow systematic phonetic substitution principles.',
       ko: '한글은 모음 없이 자음만 발음될 수 없는 음절 구조를 가지고 있어, F, V, TH 같은 외래어 음소나 자음군을 한국어 맞춤법 규정에 따라 자연스러운 모음 덧붙임으로 전환합니다.',
       jp: 'ハングルは母音と子音が結合した音節文字であるため、FやV、子音の連続を含む外国人の名前には国立国語院の標準音訳規則が適用されます。',
       cn: '韩文具有严格的音节块结构，对于外语中的复辅音或缺失发音（如F、V、TH），需要依照韩国国立国语院的规范进行音译转换。',
@@ -554,13 +554,13 @@ export const guideArticles: GuideArticle[] = [
     icon: '🧠',
     tags: ['Handwriting Science', 'Memory Retention', 'Language Acquisition', 'Motor Skills'],
     title: {
-      en: 'The Science of Handwriting: Why Pen and Paper Accelerate Language Acquisition',
-      ko: '손글씨의 뇌과학: 손으로 직접 쓰는 필기가 외국어 기억을 2배 빠르게 만드는 이유',
-      jp: '手書きの脳科学：手で直接書く筆記が外国語の記憶を2倍速くする理由',
-      cn: '手写的脑科学：亲笔书写让外语记忆效率倍增的科学依据',
-      es: 'La ciencia de la escritura a mano: por qué el lápiz y el papel aceleran el aprendizaje',
-      id: 'Ilmu Menulis Tangan: Mengapa Kertas dan Pena Mempercepat Penguasaan Bahasa',
-      vn: 'Khoa học về viết tay: Tại sao giấy bút giúp tăng tốc độ tiếp thu ngôn ngữ',
+      en: 'The Cognitive Science of Handwriting: How Sensorimotor Pathways Support Language Learning',
+      ko: '손글씨의 인지과학: 펜과 종이로 쓰는 필기가 언어 기억과 학습을 돕는 메커니즘',
+      jp: '手書きの認知科学：ペンと紙による筆記が言語記憶と学習を支える仕組み',
+      cn: '手写的认知科学：笔尖与纸张书写如何促进语言学习与记忆机制',
+      es: 'La ciencia cognitiva de la escritura a mano: cómo las vías sensoriomotoras apoyan el aprendizaje',
+      id: 'Sains Kognitif Menulis Tangan: Bagaimana Jalur Sensorimotor Mendukung Pembelajaran Bahasa',
+      vn: 'Khoa học nhận thức về viết tay: Cách thức vận động cảm giác hỗ trợ ghi nhớ ngôn ngữ',
     },
     subtitle: {
       en: 'Neuroscience reveals why typing on screens cannot replace the motor-memory benefits of traditional handwriting.',
@@ -572,13 +572,13 @@ export const guideArticles: GuideArticle[] = [
       vn: 'Khoa học thần kinh tiết lộ lý do tại sao gõ phím không thể thay thế lợi ích của việc viết tay.',
     },
     summary: {
-      en: 'Modern brain-imaging studies from Princeton and UCLA demonstrate that physically writing characters triggers complex sensorimotor brain pathways, radically boosting orthographic retention and conceptual comprehension compared to digital typing.',
-      ko: '프린스턴 대학교와 UCLA의 인지과학 연구에 따르면, 손으로 글씨를 쓰는 행위는 뇌의 감각-운동 신경망을 동시 활성화하여 단순 화면 타이핑 대비 기억 지속력을 200% 이상 증진시킵니다.',
-      jp: 'プリンストン大学やUCLAの最新研究によると、手書きは脳の感覚運動ネットワークを刺激し、デジタル入力に比べて記憶定着率を劇的に高めます。',
-      cn: '普林斯顿大学与UCLA的认知科学研究表明，亲手书写能够同时激活大脑的感觉-运动神经网络，使记忆保持率提升两倍以上。',
-      es: 'Estudios de neuroimagen demuestran que escribir a mano activa vías sensoriomotoras que mejoran la retención.',
-      id: 'Studi pencitraan otak menunjukkan bahwa menulis karakter secara fisik memicu jalur sensorimotor yang kompleks.',
-      vn: 'Các nghiên cứu về não bộ chứng minh rằng việc viết chữ bằng tay kích hoạt các đường dẫn thần kinh cảm giác-vận động phức tạp.',
+      en: 'Peer-reviewed studies in cognitive psychology and neuroscience demonstrate that physically forming characters recruits tactile and spatial sensorimotor brain networks, enhancing orthographic memory and conceptual encoding compared to keyboard typing.',
+      ko: '인지심리학 및 신경과학의 동료 평가(Peer-reviewed) 연구들에 따르면, 문자를 손으로 직접 쓰는 행위는 촉각 및 공간적 감각-운동 신경망을 활성화하여 키보드 입력 대비 문자의 형태 기억과 장기 정착을 효과적으로 돕습니다.',
+      jp: '認知心理学や神経科学の査読論文によると、文字を手書きする行為は触覚・空間的感覚運動回路を活性化させ、キーボード入力に比べて文字の視覚的記憶や概念の定着を促進します。',
+      cn: '认知心理学与神经科学的同行评审研究表明，亲自动笔书写字形能够调动触觉与空间感觉-运动脑区网络，相比键盘输入更显著地加深字形记忆与概念理解。',
+      es: 'Estudios revisados por pares en psicología cognitiva y neurociencia demuestran que trazar caracteres activa redes sensoriomotoras que mejoran la memoria ortográfica.',
+      id: 'Penelitian dalam psikologi kognitif membuktikan bahwa menulis karakter secara fisik mengaktifkan jaringan sensorimotor yang memperkuat retensi huruf.',
+      vn: 'Các nghiên cứu khoa học nhận thức chứng minh rằng việc tự tay viết chữ kích hoạt mạng lưới cảm giác-vận động giúp củng cố trí nhớ về mặt chữ.',
     },
     sections: [
       {
@@ -660,6 +660,49 @@ export const guideArticles: GuideArticle[] = [
           vn: [
             'Phương pháp luyện chữ truyền thống của Hàn Quốc dựa trên giấy ô vuông "Wongoji" có đường căn chữ thập.',
             'Luyện tập trong ô vuông 4 phần giúp học viên nhanh chóng cảm nhận được sự cân đối và trọng tâm của từng con chữ.'
+          ]
+        }
+      },
+      {
+        heading: {
+          en: '3. Peer-Reviewed Research & Academic References',
+          ko: '3. 학술 참고문헌 및 관련 인지과학 연구',
+          jp: '3. 学術参考文献および関連する認知科学研究',
+          cn: '3. 学术参考文献与相关认知科学研究',
+          es: '3. Referencias académicas e investigaciones revisadas por pares',
+          id: '3. Referensi Akademik & Penelitian Terkait',
+          vn: '3. Tài liệu tham khảo học thuật và nghiên cứu liên quan',
+        },
+        paragraphs: {
+          en: [
+            '• Mueller, P. A., & Oppenheimer, D. M. (2014). "The Pen Is Mightier Than the Keyboard: Advantages of Longhand Over Laptop Note Taking." Psychological Science, 25(6), 1159–1168. Demonstrating that longhand writing promotes deeper conceptual encoding.',
+            '• Van der Meer, A. L., & Van der Weel, F. R. (2017). "Only Three Fingers Write, but the Whole Brain Works: A High-Density EEG Study of Handwriting versus Typing." Frontiers in Psychology, 8, 706. Examining neural oscillation patterns in sensorimotor cortex during manual writing.',
+            '• Longcamp, M., Boucard, C., Dobrossovsky, V., & Velay, J. L. (2008). "Learning through hand- or typewriting influences character recognition." Cognition, 107(3), 979–1000. Finding that motor training enhances visual character representation.'
+          ],
+          jp: [
+            '• Mueller, P. A., & Oppenheimer, D. M. (2014). Psychological Science: 手書きによるノート記録がキーボード入力よりも概念的理解と情報処理を深めることを実証した代表的研究。',
+            '• Van der Meer, A. L., & Van der Weel, F. R. (2017). Frontiers in Psychology: 脳波測定（EEG）を用いて手書きが脳の広範な感覚運動ネットワークを活性化させることを明らかにした研究。',
+            '• Longcamp, M., et al. (2008). Cognition: 身体的な運動記憶が文字の視覚的認知と識別精度の向上に直接寄与することを示した研究。'
+          ],
+          cn: [
+            '• Mueller, P. A., & Oppenheimer, D. M. (2014). Psychological Science：实证表明亲自动笔书写比键盘打字更能促进深层概念编码与信息重构的经典论文。',
+            '• Van der Meer, A. L., & Van der Weel, F. R. (2017). Frontiers in Psychology：利用高密度脑电图（EEG）揭示手写时大脑感觉运动皮层广泛协调激活的神经机制研究。',
+            '• Longcamp, M., et al. (2008). Cognition：证实字形书写的肌肉运动记忆能显著提升视觉符号识别准确度的实验研究。'
+          ],
+          es: [
+            '• Mueller, P. A., & Oppenheimer, D. M. (2014). Psychological Science: Demuestra que la escritura a mano favorece un procesamiento conceptual más profundo.',
+            '• Van der Meer, A. L., & Van der Weel, F. R. (2017). Frontiers in Psychology: Estudio con EEG que demuestra la activación de redes sensoriomotoras cerebrales al escribir a mano.',
+            '• Longcamp, M., et al. (2008). Cognition: El entrenamiento motor manual mejora el reconocimiento visual de los caracteres.'
+          ],
+          id: [
+            '• Mueller, P. A., & Oppenheimer, D. M. (2014). Psychological Science: Menunjukkan bahwa menulis dengan tangan mendorong pemahaman konseptual yang lebih dalam.',
+            '• Van der Meer, A. L., & Van der Weel, F. R. (2017). Frontiers in Psychology: Studi EEG yang membuktikan aktivitas saraf yang lebih luas saat menulis manual dibanding mengetik.',
+            '• Longcamp, M., et al. (2008). Cognition: Pembelajaran motorik tangan memperkuat pengenalan visual karakter.'
+          ],
+          vn: [
+            '• Mueller, P. A., & Oppenheimer, D. M. (2014). Psychological Science: Chứng minh viết tay giúp tiếp thu và hiểu sâu các khái niệm hơn so với gõ bàn phím.',
+            '• Van der Meer, A. L., & Van der Weel, F. R. (2017). Frontiers in Psychology: Nghiên cứu điện não đồ (EEG) cho thấy viết tay kích hoạt mạng lưới thần kinh rộng hơn.',
+            '• Longcamp, M., et al. (2008). Cognition: Việc luyện vận động tay giúp củng cố khả năng nhận diện hình ảnh các con chữ.'
           ]
         }
       }

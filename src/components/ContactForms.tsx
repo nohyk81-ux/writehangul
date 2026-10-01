@@ -80,7 +80,7 @@ export default function ContactForms() {
 
   return (
     <>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 w-full">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 w-full mb-12">
         {/* Support Card Button */}
         <button 
           onClick={() => setActiveModal('support')}
@@ -90,7 +90,10 @@ export default function ContactForms() {
             <Mail size={40} />
           </div>
           <h2 className="text-2xl font-bold text-muk mb-3">{t('supportTitle')}</h2>
-          <p className="text-muk/70">{t('supportDesc')}</p>
+          <p className="text-muk/70 mb-4">{t('supportDesc')}</p>
+          <span className="inline-block text-xs font-mono text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-200">
+            support@writehangul.com
+          </span>
         </button>
 
         {/* Business Card Button */}
@@ -102,9 +105,40 @@ export default function ContactForms() {
             <MessageSquare size={40} />
           </div>
           <h2 className="text-2xl font-bold text-muk mb-3">{t('bizTitle')}</h2>
-          <p className="text-muk/70">{t('bizDesc')}</p>
+          <p className="text-muk/70 mb-4">{t('bizDesc')}</p>
+          <span className="inline-block text-xs font-mono text-green-600 bg-green-50 px-3 py-1 rounded-full border border-green-200">
+            contact@writehangul.com
+          </span>
         </button>
       </div>
+
+      {/* Official Direct Contact & Operational Details */}
+      <section className="w-full bg-white rounded-2xl border border-muk/10 p-6 md:p-8 shadow-sm">
+        <h3 className="text-lg font-bold text-muk mb-4 flex items-center gap-2">
+          <span>📬 Official Contact Channels & Operational Guidelines</span>
+        </h3>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-sm text-muk/80">
+          <div className="bg-hanji p-4 rounded-xl border border-muk/10">
+            <span className="font-bold text-xs uppercase tracking-wider text-seal block mb-1">Direct Inquiries</span>
+            <p className="font-medium text-muk">
+              <a href="mailto:contact@writehangul.com" className="text-blue-600 hover:underline">contact@writehangul.com</a>
+            </p>
+            <p className="text-xs text-muk/60 mt-1">General partnerships & site feedback</p>
+          </div>
+          <div className="bg-hanji p-4 rounded-xl border border-muk/10">
+            <span className="font-bold text-xs uppercase tracking-wider text-seal block mb-1">Technical Support</span>
+            <p className="font-medium text-muk">
+              <a href="mailto:support@writehangul.com" className="text-blue-600 hover:underline">support@writehangul.com</a>
+            </p>
+            <p className="text-xs text-muk/60 mt-1">PDF generator & handwriting tool bug reports</p>
+          </div>
+          <div className="bg-hanji p-4 rounded-xl border border-muk/10">
+            <span className="font-bold text-xs uppercase tracking-wider text-seal block mb-1">Response Guarantee</span>
+            <p className="font-bold text-muk">Within 24–48 Hours</p>
+            <p className="text-xs text-muk/60 mt-1">Operating hours: Mon–Fri (KST)</p>
+          </div>
+        </div>
+      </section>
 
       {/* Modal Overlay */}
       {activeModal !== 'none' && (
