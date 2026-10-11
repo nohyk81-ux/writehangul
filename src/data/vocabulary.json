@@ -4,11 +4,14 @@
       "id": "alphabet",
       "translations": {
         "en": "Hangul Alphabet",
+        "jp": "ハングルアルファベット",
         "ja": "ハングルアルファベット",
+        "cn": "韩文字母",
         "zh-CN": "韩语字母",
         "zh-TW": "韓語字母",
         "es": "Alfabeto Hangul",
         "id": "Alfabet Hangeul",
+        "vn": "Bảng chữ cái Hangul",
         "vi": "Bảng chữ cái Hangul"
       },
       "items": [
@@ -111,76 +114,234 @@
       ]
     },
     {
-      "id": "k-food",
+      "id": "kpop",
       "translations": {
-        "en": "K-Food",
-        "ja": "韓国料理",
-        "zh-CN": "韩国美食",
-        "zh-TW": "韓國美食",
-        "es": "Comida Coreana",
-        "id": "Makanan Korea",
-        "vi": "Ẩm thực Hàn Quốc"
+        "en": "K-Culture Phrases",
+        "jp": "K-カルチャー必須表現",
+        "ja": "K-カルチャー必須表現",
+        "cn": "K-Culture精选用语",
+        "zh-CN": "K-Culture精选用语",
+        "zh-TW": "K-Culture精選用語",
+        "es": "Frases K-Culture",
+        "id": "Ungkapan K-Culture",
+        "vn": "Cụm từ K-Culture",
+        "vi": "Cụm từ K-Culture"
       },
       "items": [
         {
-          "korean": "비빔밥",
-          "romanization": "bibimbap"
+          "korean": "사랑",
+          "romanization": "sarang"
         },
         {
-          "korean": "김치",
-          "romanization": "kimchi"
+          "korean": "영원",
+          "romanization": "yeongwon"
         },
         {
-          "korean": "불고기",
-          "romanization": "bulgogi"
+          "korean": "기억",
+          "romanization": "gieok"
         },
         {
-          "korean": "떡볶이",
-          "romanization": "tteokbokki"
+          "korean": "마음",
+          "romanization": "maeum"
         },
         {
-          "korean": "삼겹살",
-          "romanization": "samgyeopsal"
+          "korean": "추억",
+          "romanization": "chueok"
         },
         {
-          "korean": "김밥",
-          "romanization": "gimbap"
+          "korean": "꿈",
+          "romanization": "kkum"
         },
         {
-          "korean": "라면",
-          "romanization": "ramyeon"
+          "korean": "약속",
+          "romanization": "yaksok"
         },
         {
-          "korean": "된장찌개",
-          "romanization": "doenjang-jjigae"
+          "korean": "하늘",
+          "romanization": "haneul"
         },
         {
-          "korean": "치킨",
-          "romanization": "chikin"
+          "korean": "별",
+          "romanization": "byeol"
         },
         {
-          "korean": "냉면",
-          "romanization": "naengmyeon"
+          "korean": "밤",
+          "romanization": "bam"
         },
         {
-          "korean": "잡채",
-          "romanization": "japchae"
+          "korean": "빛",
+          "romanization": "bit"
         },
         {
-          "korean": "파전",
-          "romanization": "pajeon"
+          "korean": "바람",
+          "romanization": "baram"
+        },
+        {
+          "korean": "시작",
+          "romanization": "sijak"
+        },
+        {
+          "korean": "끝",
+          "romanization": "kkeut"
+        },
+        {
+          "korean": "미소",
+          "romanization": "miso"
+        },
+        {
+          "korean": "행복",
+          "romanization": "haengbok"
+        },
+        {
+          "korean": "눈물",
+          "romanization": "nunmul"
+        },
+        {
+          "korean": "노래",
+          "romanization": "norae"
+        },
+        {
+          "korean": "목소리",
+          "romanization": "moksori"
+        },
+        {
+          "korean": "손",
+          "romanization": "son"
+        },
+        {
+          "korean": "안녕",
+          "romanization": "annyeong"
+        },
+        {
+          "korean": "부탁",
+          "romanization": "butak"
+        },
+        {
+          "korean": "고마워",
+          "romanization": "gomawo"
+        },
+        {
+          "korean": "미안해",
+          "romanization": "mianhae"
+        },
+        {
+          "korean": "진짜",
+          "romanization": "jinjja"
+        },
+        {
+          "korean": "정말",
+          "romanization": "jeongmal"
+        },
+        {
+          "korean": "항상",
+          "romanization": "hangsang"
+        },
+        {
+          "korean": "언제나",
+          "romanization": "eonjena"
+        },
+        {
+          "korean": "세상",
+          "romanization": "sesang"
+        },
+        {
+          "korean": "하루",
+          "romanization": "haru"
+        },
+        {
+          "korean": "매일",
+          "romanization": "maeil"
+        },
+        {
+          "korean": "순간",
+          "romanization": "sungan"
+        },
+        {
+          "korean": "영원히",
+          "romanization": "yeongwonhi"
+        },
+        {
+          "korean": "다시",
+          "romanization": "dasi"
+        },
+        {
+          "korean": "지금",
+          "romanization": "jigeum"
+        },
+        {
+          "korean": "여기",
+          "romanization": "yeogi"
+        },
+        {
+          "korean": "어디",
+          "romanization": "eodi"
+        },
+        {
+          "korean": "그때",
+          "romanization": "geuttae"
+        },
+        {
+          "korean": "우리",
+          "romanization": "uri"
+        },
+        {
+          "korean": "너",
+          "romanization": "neo"
+        },
+        {
+          "korean": "나",
+          "romanization": "na"
+        },
+        {
+          "korean": "그대",
+          "romanization": "geudae"
+        },
+        {
+          "korean": "사랑해",
+          "romanization": "saranghae"
+        },
+        {
+          "korean": "좋아해",
+          "romanization": "joahae"
+        },
+        {
+          "korean": "기다려",
+          "romanization": "gidaryeo"
+        },
+        {
+          "korean": "잊지마",
+          "romanization": "itjima"
+        },
+        {
+          "korean": "힘내",
+          "romanization": "himnae"
+        },
+        {
+          "korean": "꽃",
+          "romanization": "kkot"
+        },
+        {
+          "korean": "음악",
+          "romanization": "eumak"
+        },
+        {
+          "korean": "무대",
+          "romanization": "mudae"
         }
       ]
     },
     {
       "id": "travel",
       "translations": {
-        "en": "Travel Phrases",
+        "en": "Travel Korean",
+        "jp": "旅行韓国語",
         "ja": "旅行会話",
+        "cn": "旅行常用韩语",
         "zh-CN": "旅行常用语",
         "zh-TW": "旅行常用語",
         "es": "Frases de Viaje",
         "id": "Frasa Perjalanan",
+        "vn": "Cụm từ du lịch",
         "vi": "Cụm từ du lịch"
       },
       "items": [
@@ -231,18 +392,380 @@
         {
           "korean": "예뻐요",
           "romanization": "yeppeoyo"
+        },
+        {
+          "korean": "어디예요",
+          "romanization": "eodiyeyo"
+        },
+        {
+          "korean": "여기요",
+          "romanization": "yeogiyo"
+        },
+        {
+          "korean": "버스",
+          "romanization": "beoseu"
+        },
+        {
+          "korean": "택시",
+          "romanization": "taeksi"
+        },
+        {
+          "korean": "호텔",
+          "romanization": "hotel"
+        },
+        {
+          "korean": "역",
+          "romanization": "yeok"
+        },
+        {
+          "korean": "입구",
+          "romanization": "ipgu"
+        },
+        {
+          "korean": "출구",
+          "romanization": "chulgu"
+        },
+        {
+          "korean": "지도",
+          "romanization": "jido"
+        },
+        {
+          "korean": "표",
+          "romanization": "pyo"
+        },
+        {
+          "korean": "카드",
+          "romanization": "kadeu"
+        },
+        {
+          "korean": "현금",
+          "romanization": "hyeongeum"
+        },
+        {
+          "korean": "영수증",
+          "romanization": "yeongsujeung"
+        },
+        {
+          "korean": "물",
+          "romanization": "mul"
+        },
+        {
+          "korean": "메뉴판",
+          "romanization": "menyupan"
+        },
+        {
+          "korean": "체크인",
+          "romanization": "chekeuin"
+        },
+        {
+          "korean": "예약",
+          "romanization": "yeyak"
+        },
+        {
+          "korean": "길",
+          "romanization": "gil"
+        },
+        {
+          "korean": "병원",
+          "romanization": "byeongwon"
+        },
+        {
+          "korean": "약국",
+          "romanization": "yakguk"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "translations": {
+        "en": "Korean Food",
+        "jp": "韓国料理",
+        "ja": "韓国料理",
+        "cn": "韩国美食",
+        "zh-CN": "韩国美食",
+        "zh-TW": "韓國美食",
+        "es": "Comida Coreana",
+        "id": "Makanan Korea",
+        "vn": "Ẩm thực Hàn Quốc",
+        "vi": "Ẩm thực Hàn Quốc"
+      },
+      "items": [
+        {
+          "korean": "비빔밥",
+          "romanization": "bibimbap"
+        },
+        {
+          "korean": "김치",
+          "romanization": "kimchi"
+        },
+        {
+          "korean": "불고기",
+          "romanization": "bulgogi"
+        },
+        {
+          "korean": "떡볶이",
+          "romanization": "tteokbokki"
+        },
+        {
+          "korean": "삼겹살",
+          "romanization": "samgyeopsal"
+        },
+        {
+          "korean": "김밥",
+          "romanization": "gimbap"
+        },
+        {
+          "korean": "라면",
+          "romanization": "ramyeon"
+        },
+        {
+          "korean": "된장찌개",
+          "romanization": "doenjang-jjigae"
+        },
+        {
+          "korean": "치킨",
+          "romanization": "chikin"
+        },
+        {
+          "korean": "냉면",
+          "romanization": "naengmyeon"
+        },
+        {
+          "korean": "잡채",
+          "romanization": "japchae"
+        },
+        {
+          "korean": "파전",
+          "romanization": "pajeon"
+        },
+        {
+          "korean": "순두부찌개",
+          "romanization": "sundubu-jjigae"
+        },
+        {
+          "korean": "갈비탕",
+          "romanization": "galbitang"
+        },
+        {
+          "korean": "김치찌개",
+          "romanization": "kimchi-jjigae"
+        },
+        {
+          "korean": "만두",
+          "romanization": "mandu"
+        },
+        {
+          "korean": "떡국",
+          "romanization": "tteokguk"
+        },
+        {
+          "korean": "설렁탕",
+          "romanization": "seolleongtang"
+        },
+        {
+          "korean": "칼국수",
+          "romanization": "kalguksu"
+        },
+        {
+          "korean": "핫도그",
+          "romanization": "hatdogeu"
+        },
+        {
+          "korean": "어묵",
+          "romanization": "eomuk"
+        },
+        {
+          "korean": "호떡",
+          "romanization": "hotteok"
+        },
+        {
+          "korean": "팥빙수",
+          "romanization": "patbingsu"
+        },
+        {
+          "korean": "보쌈",
+          "romanization": "bossam"
+        }
+      ]
+    },
+    {
+      "id": "greetings",
+      "translations": {
+        "en": "Greetings",
+        "jp": "日常の挨拶",
+        "ja": "日常の挨拶",
+        "cn": "问候与礼貌用语",
+        "zh-CN": "问候与礼貌用语",
+        "zh-TW": "問候與禮貌用語",
+        "es": "Saludos",
+        "id": "Salam & Sapaan",
+        "vn": "Lời chào hỏi",
+        "vi": "Lời chào hỏi"
+      },
+      "items": [
+        {
+          "korean": "안녕하세요",
+          "romanization": "annyeonghaseyo"
+        },
+        {
+          "korean": "안녕하십니까",
+          "romanization": "annyeonghasimnikka"
+        },
+        {
+          "korean": "안녕",
+          "romanization": "annyeong"
+        },
+        {
+          "korean": "반갑습니다",
+          "romanization": "bangapseumnida"
+        },
+        {
+          "korean": "처음 뵙겠습니다",
+          "romanization": "cheoeum boepgetseumnida"
+        },
+        {
+          "korean": "안녕히 계세요",
+          "romanization": "annyeonghi gyeseyo"
+        },
+        {
+          "korean": "안녕히 가세요",
+          "romanization": "annyeonghi gaseyo"
+        },
+        {
+          "korean": "잘 가",
+          "romanization": "jal ga"
+        },
+        {
+          "korean": "좋은 아침이에요",
+          "romanization": "joeun achimieyo"
+        },
+        {
+          "korean": "잘 자요",
+          "romanization": "jal jayo"
+        },
+        {
+          "korean": "안녕히 주무세요",
+          "romanization": "annyeonghi jumuseyo"
+        },
+        {
+          "korean": "감사합니다",
+          "romanization": "gamsahamnida"
+        },
+        {
+          "korean": "고맙습니다",
+          "romanization": "gomapseumnida"
+        },
+        {
+          "korean": "고마워",
+          "romanization": "gomawo"
+        },
+        {
+          "korean": "죄송합니다",
+          "romanization": "joesonghamnida"
+        },
+        {
+          "korean": "미안합니다",
+          "romanization": "mianhamnida"
+        },
+        {
+          "korean": "실례합니다",
+          "romanization": "sillyehamnida"
+        },
+        {
+          "korean": "오래간만이에요",
+          "romanization": "oraeganmanieyo"
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "translations": {
+        "en": "Business",
+        "jp": "ビジネス韓国語",
+        "ja": "ビジネス韓国語",
+        "cn": "商务韩语",
+        "zh-CN": "商务韩语",
+        "zh-TW": "商務韓語",
+        "es": "Negocios",
+        "id": "Bisnis",
+        "vn": "Tiếng Hàn thương mại",
+        "vi": "Tiếng Hàn thương mại"
+      },
+      "items": [
+        {
+          "korean": "출근",
+          "romanization": "chulgeun"
+        },
+        {
+          "korean": "퇴근",
+          "romanization": "toegeun"
+        },
+        {
+          "korean": "회의",
+          "romanization": "hoeui"
+        },
+        {
+          "korean": "보고서",
+          "romanization": "bogoseo"
+        },
+        {
+          "korean": "결재",
+          "romanization": "gyeoljae"
+        },
+        {
+          "korean": "계약서",
+          "romanization": "gyeyakseo"
+        },
+        {
+          "korean": "명함",
+          "romanization": "myeongham"
+        },
+        {
+          "korean": "업무",
+          "romanization": "eopmu"
+        },
+        {
+          "korean": "프로젝트",
+          "romanization": "peurojekteu"
+        },
+        {
+          "korean": "거래처",
+          "romanization": "georaecheo"
+        },
+        {
+          "korean": "협력",
+          "romanization": "hyeomnyeok"
+        },
+        {
+          "korean": "프레젠테이션",
+          "romanization": "peurejenteisyeon"
+        },
+        {
+          "korean": "이메일",
+          "romanization": "imeil"
+        },
+        {
+          "korean": "수고하셨습니다",
+          "romanization": "sugohasyeotseumnida"
+        },
+        {
+          "korean": "잘 부탁드립니다",
+          "romanization": "jal butakdeurimnida"
         }
       ]
     },
     {
       "id": "slang",
       "translations": {
-        "en": "Trendy Slang & Phrases",
+        "en": "Slang & Idioms",
+        "jp": "流行語・スラング",
         "ja": "流行語・日常会話",
+        "cn": "流行语与网络俚语",
         "zh-CN": "流行语与日常用语",
         "zh-TW": "流行語與日常用語",
         "es": "Jerga Moderna",
         "id": "Bahasa Gaul Trendi",
+        "vn": "Tiếng lóng thịnh hành",
         "vi": "Tiếng lóng thịnh hành"
       },
       "items": [
@@ -285,6 +808,111 @@
         {
           "korean": "멘붕",
           "romanization": "menbung"
+        },
+        {
+          "korean": "케미",
+          "romanization": "kemi"
+        },
+        {
+          "korean": "모태솔로",
+          "romanization": "motaesollo"
+        },
+        {
+          "korean": "엄친아",
+          "romanization": "eomchina"
+        },
+        {
+          "korean": "갑분싸",
+          "romanization": "gapbunssa"
+        },
+        {
+          "korean": "불금",
+          "romanization": "bulgeum"
+        },
+        {
+          "korean": "소확행",
+          "romanization": "sohwakhaeng"
+        },
+        {
+          "korean": "득템",
+          "romanization": "deuktem"
+        },
+        {
+          "korean": "치맥",
+          "romanization": "chimaek"
+        },
+        {
+          "korean": "존맛탱",
+          "romanization": "jonmattaeng"
+        },
+        {
+          "korean": "TMI",
+          "romanization": "t-m-i"
+        }
+      ]
+    },
+    {
+      "id": "proverbs",
+      "translations": {
+        "en": "Proverbs",
+        "jp": "韓国のことわざ",
+        "ja": "韓国のことわざ",
+        "cn": "韩国传统谚语",
+        "zh-CN": "韩国传统谚语",
+        "zh-TW": "韓國傳統諺語",
+        "es": "Proverbios",
+        "id": "Peribahasa",
+        "vn": "Tục ngữ",
+        "vi": "Tục ngữ"
+      },
+      "items": [
+        {
+          "korean": "시작이 반이다",
+          "romanization": "sijagi banida"
+        },
+        {
+          "korean": "가는 말이 고와야 오는 말이 곱다",
+          "romanization": "ganeun mari gowaya oneun mari gopda"
+        },
+        {
+          "korean": "티끌 모아 태산",
+          "romanization": "tikkeul moa taesan"
+        },
+        {
+          "korean": "백지장도 맞들면 낫다",
+          "romanization": "baekjijangdo matdeulmyeon natda"
+        },
+        {
+          "korean": "원숭이도 나무에서 떨어진다",
+          "romanization": "wonsung-ido namueseo tteoreojinda"
+        },
+        {
+          "korean": "고생 끝에 낙이 온다",
+          "romanization": "gosaeng kkeute nagi onda"
+        },
+        {
+          "korean": "발 없는 말이 천 리 간다",
+          "romanization": "bal eomneun mari cheon ri ganda"
+        },
+        {
+          "korean": "소 잃고 외양간 고친다",
+          "romanization": "so ilko oeyanggan gochinda"
+        },
+        {
+          "korean": "쇠뿔도 단김에 빼라",
+          "romanization": "soeppuldo dangime ppaera"
+        },
+        {
+          "korean": "콩 심은 데 콩 나고 팥 심은 데 팥 난다",
+          "romanization": "kong simeun de kong nago pat simeun de pat nanda"
+        },
+        {
+          "korean": "윗물이 맑아야 아랫물이 맑다",
+          "romanization": "wingmuri malgaya araenmuri malda"
+        },
+        {
+          "korean": "금강산도 식후경",
+          "romanization": "geumgangsando sik-hugyeong"
         }
       ]
     },
@@ -292,117 +920,48 @@
       "id": "basic-words",
       "translations": {
         "en": "Essential Words",
+        "jp": "必須単語",
         "ja": "必須単語",
+        "cn": "基本词汇",
         "zh-CN": "基本词汇",
         "zh-TW": "基本詞彙",
         "es": "Palabras Esenciales",
         "id": "Kata Penting",
+        "vn": "Từ vựng thiết yếu",
         "vi": "Từ vựng thiết yếu"
       },
       "items": [
         {
           "korean": "가족",
-          "romanization": "gajok",
-          "translations": {
-            "en": "Family",
-            "ja": "家族",
-            "zh-CN": "家庭",
-            "zh-TW": "家庭",
-            "es": "Familia",
-            "id": "Keluarga",
-            "vi": "Gia đình"
-          }
+          "romanization": "gajok"
         },
         {
           "korean": "친구",
-          "romanization": "chingu",
-          "translations": {
-            "en": "Friend",
-            "ja": "友達",
-            "zh-CN": "朋友",
-            "zh-TW": "朋友",
-            "es": "Amigo/a",
-            "id": "Teman",
-            "vi": "Bạn bè"
-          }
+          "romanization": "chingu"
         },
         {
           "korean": "학교",
-          "romanization": "hakgyo",
-          "translations": {
-            "en": "School",
-            "ja": "学校",
-            "zh-CN": "学校",
-            "zh-TW": "學校",
-            "es": "Escuela",
-            "id": "Sekolah",
-            "vi": "Trường học"
-          }
+          "romanization": "hakgyo"
         },
         {
           "korean": "회사",
-          "romanization": "hoesa",
-          "translations": {
-            "en": "Company",
-            "ja": "会社",
-            "zh-CN": "公司",
-            "zh-TW": "公司",
-            "es": "Empresa",
-            "id": "Perusahaan",
-            "vi": "Công ty"
-          }
+          "romanization": "hoesa"
         },
         {
           "korean": "사랑",
-          "romanization": "sarang",
-          "translations": {
-            "en": "Love",
-            "ja": "愛",
-            "zh-CN": "爱",
-            "zh-TW": "愛",
-            "es": "Amor",
-            "id": "Cinta",
-            "vi": "Tình yêu"
-          }
+          "romanization": "sarang"
         },
         {
           "korean": "시간",
-          "romanization": "sigan",
-          "translations": {
-            "en": "Time",
-            "ja": "時間",
-            "zh-CN": "时间",
-            "zh-TW": "時間",
-            "es": "Tiempo",
-            "id": "Waktu",
-            "vi": "Thời gian"
-          }
+          "romanization": "sigan"
         },
         {
           "korean": "오늘",
-          "romanization": "oneul",
-          "translations": {
-            "en": "Today",
-            "ja": "今日",
-            "zh-CN": "今天",
-            "zh-TW": "今天",
-            "es": "Hoy",
-            "id": "Hari ini",
-            "vi": "Hôm nay"
-          }
+          "romanization": "oneul"
         },
         {
           "korean": "내일",
-          "romanization": "naeil",
-          "translations": {
-            "en": "Tomorrow",
-            "ja": "明日",
-            "zh-CN": "明天",
-            "zh-TW": "明天",
-            "es": "Mañana",
-            "id": "Besok",
-            "vi": "Ngày mai"
-          }
+          "romanization": "naeil"
         }
       ]
     },
@@ -410,78 +969,101 @@
       "id": "sentences",
       "translations": {
         "en": "Sentence Practice",
+        "jp": "文章練習",
         "ja": "文章練習",
+        "cn": "句子练习",
         "zh-CN": "句子练习",
         "zh-TW": "句子練習",
         "es": "Práctica de Oraciones",
         "id": "Latihan Kalimat",
+        "vn": "Thực hành câu",
         "vi": "Thực hành câu"
       },
       "items": [
         {
           "korean": "안녕하세요",
-          "romanization": "annyeonghaseyo",
-          "translations": {
-            "en": "Hello",
-            "ja": "こんにちは",
-            "zh-CN": "你好",
-            "zh-TW": "你好",
-            "es": "Hola",
-            "id": "Halo",
-            "vi": "Xin chào"
-          }
+          "romanization": "annyeonghaseyo"
         },
         {
           "korean": "반갑습니다",
-          "romanization": "bangapseumnida",
-          "translations": {
-            "en": "Nice to meet you",
-            "ja": "お会いできて嬉しいです",
-            "zh-CN": "很高兴见到你",
-            "zh-TW": "很高興見到你",
-            "es": "Encantado de conocerte",
-            "id": "Senang bertemu denganmu",
-            "vi": "Rất vui được gặp bạn"
-          }
+          "romanization": "bangapseumnida"
         },
         {
           "korean": "감사합니다",
-          "romanization": "gamsahamnida",
-          "translations": {
-            "en": "Thank you",
-            "ja": "ありがとうございます",
-            "zh-CN": "谢谢",
-            "zh-TW": "謝謝",
-            "es": "Gracias",
-            "id": "Terima kasih",
-            "vi": "Cảm ơn"
-          }
+          "romanization": "gamsahamnida"
         },
         {
           "korean": "죄송합니다",
-          "romanization": "joesonghamnida",
-          "translations": {
-            "en": "I'm sorry",
-            "ja": "申し訳ありません",
-            "zh-CN": "对不起",
-            "zh-TW": "對不起",
-            "es": "Lo siento",
-            "id": "Maaf",
-            "vi": "Xin lỗi"
-          }
+          "romanization": "joesonghamnida"
         },
         {
           "korean": "잘 부탁드립니다",
-          "romanization": "jal butakdeurimnida",
-          "translations": {
-            "en": "Please take care of me",
-            "ja": "よろしくお願いします",
-            "zh-CN": "请多关照",
-            "zh-TW": "請多關照",
-            "es": "Por favor cuídame",
-            "id": "Mohon bantuannya",
-            "vi": "Xin hãy giúp đỡ"
-          }
+          "romanization": "jal butakdeurimnida"
+        }
+      ]
+    },
+    {
+      "id": "k-food",
+      "translations": {
+        "en": "K-Food",
+        "jp": "韓国料理",
+        "ja": "韓国料理",
+        "cn": "韩国美食",
+        "zh-CN": "韩国美食",
+        "zh-TW": "韓國美食",
+        "es": "Comida Coreana",
+        "id": "Makanan Korea",
+        "vn": "Ẩm thực Hàn Quốc",
+        "vi": "Ẩm thực Hàn Quốc"
+      },
+      "items": [
+        {
+          "korean": "비빔밥",
+          "romanization": "bibimbap"
+        },
+        {
+          "korean": "김치",
+          "romanization": "kimchi"
+        },
+        {
+          "korean": "불고기",
+          "romanization": "bulgogi"
+        },
+        {
+          "korean": "떡볶이",
+          "romanization": "tteokbokki"
+        },
+        {
+          "korean": "삼겹살",
+          "romanization": "samgyeopsal"
+        },
+        {
+          "korean": "김밥",
+          "romanization": "gimbap"
+        },
+        {
+          "korean": "라면",
+          "romanization": "ramyeon"
+        },
+        {
+          "korean": "된장찌개",
+          "romanization": "doenjang-jjigae"
+        },
+        {
+          "korean": "치킨",
+          "romanization": "chikin"
+        },
+        {
+          "korean": "냉면",
+          "romanization": "naengmyeon"
+        },
+        {
+          "korean": "잡채",
+          "romanization": "japchae"
+        },
+        {
+          "korean": "파전",
+          "romanization": "pajeon"
         }
       ]
     }
