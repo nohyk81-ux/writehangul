@@ -120,7 +120,7 @@
     "section1Title": "1. Information We Collect",
     "section1Text": "We do not require users to create an account to use our services. We collect minimal information to ensure the core functionality of our service: Local storage for saving your practice words and attendance records locally on your device, and Analytics (Google Analytics/Microsoft Clarity) to understand how users interact with our website.",
     "section2Title": "2. Use of Information",
-    "section2Text": "The information we collect is used solely to improve the user experience and maintain the performance of the Website. Images uploaded to our AI Scanner are processed temporarily via secure APIs and are not stored permanently on our servers.",
+    "section2Text": "The information we collect is used solely to improve the user experience and maintain the performance of the Website. Name transliteration queries are processed temporarily and are not stored permanently on our servers.",
     "section3Title": "3. Third-Party Services",
     "section3Text": "We use Google AdSense to display advertisements. AdSense uses cookies to serve ads based on a user's prior visits to our website or other websites. You can opt out of personalized advertising by visiting Google's Ads Settings.",
     "section4Title": "4. Microsoft Clarity",

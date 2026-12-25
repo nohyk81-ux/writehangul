@@ -274,7 +274,7 @@ export const categoryGuides: Record<string, CategoryGuide> = {
       }
     ],
     funFact: {
-      en: 'Many famous K-Pop lyrics deliberately blend rhythmic Korean onomatopoeia (like "Ddu-du ddu-du" or "Ring Ding Dong") to maximize catchy phonetic energy.',
+      en: 'Many popular Korean songs deliberately blend rhythmic onomatopoeia and expressive vocabulary to create memorable, catchy phonetic hooks.',
       jp: 'K-POPのヒット曲には、韓国語特有のリズミカルな擬音語・擬態語が巧みに織り交ぜられ、中毒性のあるキャッチーなメロディを生み出しています。',
       cn: '许多风靡全球的K-Pop名曲巧妙融入了韩语特有的拟声词与节奏韵律，打造出令人无法自拔的洗脑旋律。',
       es: 'Muchas canciones famosas de K-Pop incorporan onomatopeyas rítmicas coreanas para crear estribillos inolvidables.',
@@ -439,6 +439,112 @@ export const categoryGuides: Record<string, CategoryGuide> = {
       es: 'El famoso proverbio "El comienzo es la mitad del camino" nos recuerda que dar el primer paso ya es un gran logro.',
       id: 'Peribahasa "Memulai adalah separuh dari perjalanan" mengingatkan bahwa mengambil pena untuk belajar adalah awal kesuksesan!',
       vn: 'Câu tục ngữ "Vạn sự khởi đầu nan, bắt đầu là đã xong một nửa" (시작이 반이다) luôn nhắc nhở người học rằng đặt bút viết nét đầu tiên là bạn đã tiến rất xa!',
+    }
+  },
+  'basic-words': {
+    id: 'basic-words',
+    badge: {
+      en: 'Core Vocabulary',
+      jp: '基礎必須単語',
+      cn: '基础核心词汇',
+      es: 'Vocabulario Esencial',
+      id: 'Kosakata Inti',
+      vn: 'Từ vựng cốt lõi',
+    },
+    title: {
+      en: 'Building Fluency with High-Frequency Everyday Korean Words',
+      jp: '日常会話の土台を作る基礎単語ライティングガイド',
+      cn: '夯实韩语读写基础：高频日常核心词汇书写指南',
+      es: 'Construyendo fluidez con palabras coreanas cotidianas de alta frecuencia',
+      id: 'Membangun Kelancaran dengan Kosakata Dasar Sehari-hari',
+      vn: 'Xây dựng nền tảng với các từ vựng tiếng Hàn thông dụng nhất',
+    },
+    intro: {
+      en: 'Transitioning from individual letters to whole words is the most rewarding stage of learning Hangul. High-frequency nouns like "Gajok" (가족, family), "Chingu" (친구, friend), and "Sigan" (시간, time) teach how two-syllable blocks balance visual weight.',
+      jp: '単一の字母から実際の単語へとステップアップする段階です。「家族（가족）」「友達（친구）」「時間（시간）」などの日常頻出名詞を書くことで、2音節ブロック同士のバランスの取り方が身につきます。',
+      cn: '从单个字母进阶到完整词汇，是韩语书写最具成就感的阶段。练习“가족（家人）”“친구（朋友）”“시간（时间）”等高频名词，有助于掌握双音节词块的视觉平衡。',
+      es: 'Pasar de letras individuales a palabras completas enseña cómo se equilibran los bloques silábicos. Sustantivos cotidianos como "Gajok" (familia) y "Chingu" (amigo) son ideales para empezar.',
+      id: 'Beralih dari huruf tunggal ke kata utuh melatih keseimbangan visual blok suku kata. Kata benda sehari-hari seperti "Gajok" (keluarga) dan "Chingu" (teman) sangat ideal untuk latihan awal.',
+      vn: 'Chuyển từ chữ cái đơn lẻ sang từ vựng hoàn chỉnh giúp bạn làm quen với sự cân đối giữa các khối âm tiết qua những danh từ quen thuộc như "Gajok" (gia đình) hay "Chingu" (bạn bè).',
+    },
+    culturalContext: {
+      en: 'Many foundational Korean nouns combine pure Korean roots (like 사랑, sarang) with Sino-Korean roots (like 가족, 家族; 시간, 時間). Recognizing these two layers helps learners expand their vocabulary systematically.',
+      jp: '韓国語の基礎名詞には、固有語（사랑＝愛）と漢字語（가족＝家族、시간＝時間）の2つの系統があります。漢字語の音の響きを意識すると語彙習得が格段にスムーズになります。',
+      cn: '韩语基础名词由固有词（如 사랑/爱）与汉字词（如 가족/家族、시간/时间）共同构成。辨识这两种词源，能帮助学习者系统性地扩充词汇量。',
+      es: 'Muchos sustantivos básicos combinan raíces coreanas nativas (사랑) con raíces sino-coreanas (가족, 시간), lo que facilita ampliar el vocabulario sistemáticamente.',
+      id: 'Banyak kata benda dasar menggabungkan akar kata asli Korea (사랑) dengan kata serapan Sino-Korea (가족, 시간) sehingga memudahkan perluasan kosakata.',
+      vn: 'Nhiều danh từ cơ bản kết hợp giữa từ thuần Hàn (사랑) và từ Hán-Hàn (가족, 시간), giúp người học mở rộng vốn từ một cách hệ thống.',
+    },
+    tips: [
+      {
+        en: 'Pay attention to final consonants (Batchim) in words like "학" (hak) and "랑" (rang) so the bottom consonant stays aligned inside the square grid.',
+        jp: '「학」や「랑」のようにパッチム（終声）がある文字では、下の文字が枠からはみ出さないよう上部を少しコンパクトに書くのがコツです。',
+        cn: '书写“학”“랑”等带有收音（Batchim）的字块时，上部声母和韵母需略微紧凑，为底部收音留出稳固空间。',
+        es: 'Presta atención a las consonantes finales (Batchim) en sílabas como "학" y "랑" para mantenerlas alineadas dentro del cuadro.',
+        id: 'Perhatikan konsonan akhir (Batchim) pada suku kata seperti "학" dan "랑" agar tetap sejajar rapi di dalam kotak.',
+        vn: 'Chú ý phụ âm cuối (Batchim) trong các âm tiết như "학" và "랑" để giữ chữ gọn gàng trong ô vuông.',
+      }
+    ],
+    funFact: {
+      en: 'In Korean, the word for "today" (오늘, oneul) and "tomorrow" (내일, naeil) are used together constantly in daily planning, and practicing both trains horizontal vs. vertical vowel placement.',
+      jp: '「今日（오늘）」は固有語、「明日（내일）」は漢字語（来日）に由来します。横長母音（ㅗ・ㅡ）と縦長母音（ㅐ・ㅣ）の両方をバランス良く練習できる好例です。',
+      cn: '“今天（오늘）”是固有词，而“明天（내일）”则源自汉字词“来日”。同时练习这两个词，可以一次性锻炼横向与纵向元音的排版结构。',
+      es: 'Practicar "오늘" (hoy) y "내일" (mañana) entrena tanto las vocales horizontales como las verticales en una sola sesión.',
+      id: 'Berlatih kata "오늘" (hari ini) dan "내일" (besok) melatih penempatan vokal horizontal dan vertikal sekaligus.',
+      vn: 'Luyện viết cặp từ "오늘" (hôm nay) và "내일" (ngày mai) giúp bạn thực hành cả nguyên âm ngang và nguyên âm dọc.',
+    }
+  },
+  sentences: {
+    id: 'sentences',
+    badge: {
+      en: 'Sentence Composition',
+      jp: '文章ライティング',
+      cn: '句子书写与空格规范',
+      es: 'Composición de Oraciones',
+      id: 'Penyusunan Kalimat',
+      vn: 'Luyện viết câu',
+    },
+    title: {
+      en: 'Mastering Korean Word Spacing (Tteuieosseugi) in Full Sentences',
+      jp: '韓国語の分かち書きと自然な文章リズムの練習ガイド',
+      cn: '掌握韩语分词空格（띄어쓰기）与完整句子书写规范',
+      es: 'Dominando el espaciado entre palabras (Tteuieosseugi) en oraciones completas',
+      id: 'Menguasai Spasi Kata Bahasa Korea (Tteuieosseugi) dalam Kalimat Utuh',
+      vn: 'Làm chủ quy tắc giãn cách từ (Tteuieosseugi) khi viết câu tiếng Hàn',
+    },
+    intro: {
+      en: 'Writing complete Korean sentences requires more than neat individual characters—it requires consistent spacing between word units (Eojeol) and steady baseline alignment across the page.',
+      jp: '韓国語の文章を美しく書くには、一文字ごとの正確さに加えて「分かち書き（띄어쓰기）」のリズムと行の水平ラインを揃えることが欠かせません。',
+      cn: '书写完整的韩语句子，不仅需要单字工整，更要求准确掌握词组间的空格规则（띄어쓰기）以及整行文字的水平对齐。',
+      es: 'Escribir oraciones completas en coreano requiere espaciado consistente entre unidades de palabras (Eojeol) y una alineación uniforme en la línea.',
+      id: 'Menulis kalimat utuh memerlukan spasi yang konsisten antar unit kata (Eojeol) serta kesejajaran baris yang rapi.',
+      vn: 'Viết câu tiếng Hàn hoàn chỉnh đòi hỏi khoảng cách hợp lý giữa các cụm từ (Eojeol) và sự thẳng hàng xuyên suốt dòng viết.',
+    },
+    culturalContext: {
+      en: 'Korean adopted modern word spacing (띄어쓰기) in the late 19th century to make printed texts easier to read. Particles (like 은/는, 이/가) attach directly to nouns without a space, while separate words get one space.',
+      jp: '現代韓国語の分かち書きは19世紀末に導入されました。助詞（은/는、이/가など）は前の名詞にくっつけて書き、単語と単語の間は1マス空けるのが原則です。',
+      cn: '现代韩语的分写空格制度确立于19世纪末。格助词（如 은/는、이/가）紧贴前方名词书写不留空格，而独立词之间则空一格。',
+      es: 'El espaciado moderno coreano se adoptó a finales del siglo XIX. Las partículas se unen directamente al sustantivo sin espacio.',
+      id: 'Spasi kata modern diadopsi pada akhir abad ke-19. Partikel tata bahasa menempel langsung pada kata benda tanpa spasi.',
+      vn: 'Quy tắc viết cách chữ hiện đại được áp dụng từ cuối thế kỷ 19. Các tiểu từ gắn liền ngay sau danh từ mà không có khoảng trắng.',
+    },
+    tips: [
+      {
+        en: 'Leave one full grid box empty between separate words in sentences like "잘 부탁드립니다" (Nice to work with you).',
+        jp: '「잘 부탁드립니다」のような文では、「잘」と「부탁드립니다」の間に原稿用紙1マス分のスペースを空けて書きましょう。',
+        cn: '书写“잘 부탁드립니다”时，“잘”与“부탁드립니다”之间空出一个完整字格，其余部分紧凑连贯。',
+        es: 'Deja un cuadro vacío entre palabras separadas en frases como "잘 부탁드립니다".',
+        id: 'Sisakan satu kotak kosong di antara kata yang terpisah pada kalimat seperti "잘 부탁드립니다".',
+        vn: 'Để trống một ô lưới giữa các từ tách biệt trong câu như "잘 부탁드립니다".',
+      }
+    ],
+    funFact: {
+      en: 'Polite Korean sentences frequently end with "-습니다" (-seumnida) or "-요" (-yo), meaning your hand naturally builds muscle memory for these recurring verb endings.',
+      jp: '丁寧な韓国語の文末は「-습니다」「-요」で終わることが非常に多いため、文末表現を繰り返し手書きすることで書くスピードが飛躍的に向上します。',
+      cn: '韩语礼貌句式高频以“-습니다”或“-요”结尾，反复手写完整句子能迅速形成对常用词尾的肌肉记忆。',
+      es: 'Las oraciones corteses suelen terminar en "-습니다" o "-요", lo que facilita automatizar estas terminaciones mediante la práctica escrita.',
+      id: 'Kalimat sopan sering diakhiri dengan "-습니다" atau "-요", sehingga latihan menulis melatih memori otot akhiran kata kerja tersebut.',
+      vn: 'Câu tiếng Hàn lịch sự thường kết thúc bằng "-습니다" hoặc "-요", giúp tay bạn nhanh chóng ghi nhớ các đuôi câu quen thuộc này.',
     }
   }
 };

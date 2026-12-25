@@ -8,7 +8,7 @@ export default function PracticeSheet() {
   if (characters.length === 0) {
     return (
       <div className="text-center p-12 text-muk/50 border-2 border-dashed border-muk/20 rounded-xl print:hidden">
-        Add characters to practice, or scan an image using the AI Scanner.
+        Add characters or select a category to generate a practice sheet.
       </div>
     );
   }

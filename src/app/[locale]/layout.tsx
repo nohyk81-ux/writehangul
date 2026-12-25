@@ -5,6 +5,7 @@ import {NextIntlClientProvider} from 'next-intl';
 import {getMessages, setRequestLocale, getTranslations} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 import {routing} from '@/i18n/routing';
+import {getLocalizedAlternates} from '@/lib/seo';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import PdfGeneratorModal from '@/components/PdfGeneratorModal';
@@ -47,18 +48,7 @@ export async function generateMetadata({
     description,
     keywords,
     metadataBase: new URL('https://www.writehangul.com'),
-    alternates: {
-      canonical: `/${locale}`,
-      languages: {
-        'en': '/en',
-        'ja': '/jp',
-        'zh-Hans': '/cn',
-        'es': '/es',
-        'id': '/id',
-        'vi': '/vn',
-        'x-default': '/en',
-      },
-    },
+    alternates: getLocalizedAlternates(locale, ''),
     openGraph: {
       title,
       description,

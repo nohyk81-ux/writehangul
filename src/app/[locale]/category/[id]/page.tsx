@@ -7,6 +7,7 @@ import { categoryGuides } from '@/data/categoryGuides';
 import { routing } from '@/i18n/routing';
 import { Link } from '@/i18n/routing';
 import { BookOpen, Sparkles, Lightbulb, CheckCircle2, ArrowRight } from 'lucide-react';
+import { getLocalizedAlternates } from '@/lib/seo';
 
 export async function generateStaticParams() {
   const params: Array<{ locale: string; id: string }> = [];
@@ -33,9 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: `${title} - Korean Handwriting Practice & Guide - Write Hangul`,
     description: desc,
-    alternates: {
-      canonical: `/${locale}/category/${id}`,
-    }
+    alternates: getLocalizedAlternates(locale, `/category/${id}`),
   };
 }
 

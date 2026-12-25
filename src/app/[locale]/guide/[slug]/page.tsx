@@ -6,6 +6,7 @@ import { guideUiData } from '@/data/multilingualEducational';
 import { routing } from '@/i18n/routing';
 import { ArrowLeft, Clock, Calendar, Tag, CheckCircle2, ArrowRight, Sparkles } from 'lucide-react';
 import type { Metadata } from 'next';
+import { getLocalizedAlternates } from '@/lib/seo';
 
 export async function generateStaticParams() {
   const params: Array<{ locale: string; slug: string }> = [];
@@ -35,6 +36,7 @@ export async function generateMetadata({
   return {
     title: `${title} - Write Hangul Guide`,
     description: summary,
+    alternates: getLocalizedAlternates(locale, `/guide/${slug}`),
     openGraph: {
       title,
       description: summary,

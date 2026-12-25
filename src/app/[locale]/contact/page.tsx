@@ -1,11 +1,14 @@
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import ContactForms from '@/components/ContactForms';
+import { getLocalizedAlternates } from '@/lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: 'Contact' });
   return {
-    title: 'Contact Us - Write Hangul',
-    description: 'Get in touch with the Write Hangul team.',
+    title: `${t('title')} - Write Hangul`,
+    description: t('supportDesc'),
+    alternates: getLocalizedAlternates(locale, '/contact'),
   };
 }
 

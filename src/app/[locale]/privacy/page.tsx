@@ -1,12 +1,14 @@
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { Database, Settings, Globe, Mail } from 'lucide-react';
+import { getLocalizedAlternates } from '@/lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'Privacy' });
   return {
     title: `${t('title')} - Write Hangul`,
-    description: `Privacy Policy for Write Hangul.`,
+    description: t('section1Text').slice(0, 155),
+    alternates: getLocalizedAlternates(locale, '/privacy'),
   };
 }
 

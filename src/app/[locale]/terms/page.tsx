@@ -1,12 +1,14 @@
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { CheckCircle, FileText, AlertTriangle, Ban, RefreshCw } from 'lucide-react';
+import { getLocalizedAlternates } from '@/lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'Terms' });
   return {
     title: `${t('title')} - Write Hangul`,
-    description: `Terms of Use and Conditions for Write Hangul.`,
+    description: t('section1Text').slice(0, 155),
+    alternates: getLocalizedAlternates(locale, '/terms'),
   };
 }
 

@@ -1,6 +1,7 @@
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { BookOpen, Sparkles, Users, Music, Info } from 'lucide-react';
 import Image from 'next/image';
+import { getLocalizedAlternates } from '@/lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -8,6 +9,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: `${t('title')} - Write Hangul`,
     description: t('subtitle'),
+    alternates: getLocalizedAlternates(locale, '/history'),
   };
 }
 

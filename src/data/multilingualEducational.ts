@@ -192,8 +192,8 @@ export const homeEducationalData = {
       },
       a: {
         en: 'Adhering to correct stroke order minimizes hand fatigue through ergonomic pen momentum. It creates physical motor memory traces in the brain and preserves visual legibility when transitioning to fluid, faster handwriting styles.',
-        jp: '正しい筆順はペンの移動距離を最小化し、長時間の筆記でも手の疲れを40%以上軽減します。また、将来的に速記や崩し字を書く際にも、ネイティブが瞬時に判読できる美しい字体を保つ基盤となります。',
-        cn: '正确的笔顺能优化运笔动线，使书写更加省力流畅，长时间书写手部疲劳减少40%以上。更重要的是，在日后快速书写或连笔时，遵循标准笔顺的字迹依然能被韩国母语者轻松辨识。',
+        jp: '正しい筆順はペンの移動距離を最小化し、長時間の筆記でも手の疲れを軽減します。また、将来的に速記や崩し字を書く際にも、ネイティブが瞬時に判読できる美しい字体を保つ基盤となります。',
+        cn: '正确的笔顺能优化运笔动线，使书写更加省力流畅，减少长时间书写时的手部疲劳。更重要的是，在日后快速书写或连笔时，遵循标准笔顺的字迹依然能被韩国母语者轻松辨识。',
         es: 'Seguir el orden de trazos minimiza la fatiga de la mano con movimientos ergonómicos. Crea memoria motora en el cerebro y mantiene la legibilidad al escribir más rápido.',
         id: 'Urutan guratan yang benar mengurangi kelelahan tangan dengan gerakan pena yang ergonomis, serta menjaga keterbacaan saat menulis lebih cepat.',
         vn: 'Viết đúng thứ tự nét giúp giảm mỏi tay nhờ quỹ đạo bút mượt mà. Nó tạo trí nhớ vận động và đảm bảo người Hàn luôn đọc được chữ của bạn khi viết nhanh.',

@@ -3,12 +3,15 @@ import { Link } from '@/i18n/routing';
 import { BookOpen, ArrowRight } from 'lucide-react';
 import MyNameClient from './MyNameClient';
 import { myNameEducationalData } from '@/data/multilingualEducational';
+import { getLocalizedAlternates } from '@/lib/seo';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
+  const getLoc = (obj: any) => obj[locale] || obj['en'] || Object.values(obj)[0] || '';
   return {
-    title: 'My Name in Hangul - Write Hangul',
-    description: 'Find out how to write your name in Korean and generate a custom PDF practice sheet.',
+    title: `${getLoc(myNameEducationalData.title)} - Write Hangul`,
+    description: getLoc(myNameEducationalData.desc),
+    alternates: getLocalizedAlternates(locale, '/my-name'),
   };
 }
 
@@ -27,9 +30,25 @@ export default async function MyNamePage({
         <div className="w-20 h-20 bg-hanji rounded-full flex items-center justify-center text-4xl mb-6 mx-auto border border-muk/5">
           👤
         </div>
-        <h1 className="text-4xl md:text-5xl font-bold font-serif text-muk mb-4">What's your name?</h1>
+        <h1 className="text-4xl md:text-5xl font-bold font-serif text-muk mb-4">
+          {getLoc({
+            en: "What's your name?",
+            jp: 'お名前をハングルに',
+            cn: '将您的名字转换为韩文',
+            es: '¿Cómo se escribe tu nombre?',
+            id: 'Siapa nama Anda?',
+            vn: 'Tên của bạn trong tiếng Hàn'
+          })}
+        </h1>
         <p className="text-muk/70 max-w-lg mx-auto text-lg">
-          Enter your name in your native language, and we'll translate it into a natural Korean pronunciation for your custom practice sheet.
+          {getLoc({
+            en: "Enter your name in your native language, and we'll translate it into a natural Korean pronunciation for your custom practice sheet.",
+            jp: 'お名前を入力すると、自然な韓国語の発音に変換し、専用のハングル書き取り練習シートを作成できます。',
+            cn: '输入您的名字，系统将为您转换为符合规范的韩文音译并生成专属书写练习字帖。',
+            es: 'Ingresa tu nombre en tu idioma y lo convertiremos en una pronunciación coreana natural para tu hoja de práctica.',
+            id: 'Masukkan nama Anda dan kami akan mengubahnya ke pelafalan Hangul yang alami untuk lembar latihan khusus Anda.',
+            vn: 'Nhập tên của bạn để chuyển đổi sang cách phát âm tiếng Hàn tự nhiên và tạo bảng luyện viết riêng.'
+          })}
         </p>
       </header>
 
@@ -63,31 +82,31 @@ export default async function MyNamePage({
 
           <div className="bg-white p-5 md:p-6 rounded-2xl border border-muk/10 shadow-sm">
             <h3 className="font-bold text-base md:text-lg text-muk font-serif mb-2 flex items-center gap-2">
-              <span className="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold flex items-center justify-center">2</span>
+              <span className="w-6 h-6 rounded-full bg-blue-100 text-blue-800 text-xs font-bold flex items-center justify-center">2</span>
               {getLoc(myNameEducationalData.rule2Title)}
             </h3>
             <p className="text-muk/70 text-sm leading-relaxed">
               {getLoc(myNameEducationalData.rule2Desc)}
             </p>
           </div>
-        </div>
 
-        {/* Read More Callout */}
-        <div className="bg-hanji rounded-2xl border border-muk/10 p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div>
-            <h4 className="font-bold text-muk text-sm md:text-base font-serif mb-1">
+          <div className="bg-blue-50/70 p-5 md:p-6 rounded-2xl border border-blue-100 shadow-sm">
+            <h3 className="font-bold text-base md:text-lg text-muk font-serif mb-2">
               {getLoc(myNameEducationalData.calloutTitle)}
-            </h4>
-            <p className="text-xs md:text-sm text-muk/60">
+            </h3>
+            <p className="text-muk/70 text-sm leading-relaxed">
               {getLoc(myNameEducationalData.calloutDesc)}
             </p>
           </div>
+        </div>
+
+        <div className="text-center">
           <Link
             href="/guide/korean-name-transliteration-rules"
-            className="shrink-0 bg-blue-800 hover:bg-blue-900 text-white font-bold py-2.5 px-5 rounded-xl text-xs md:text-sm transition-all shadow-sm flex items-center gap-2"
+            className="inline-flex items-center gap-2 text-sm font-bold text-blue-700 hover:text-blue-900 transition-colors"
           >
             <span>{getLoc(myNameEducationalData.calloutBtn)}</span>
-            <ArrowRight size={14} />
+            <ArrowRight size={16} />
           </Link>
         </div>
       </section>

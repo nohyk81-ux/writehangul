@@ -4,6 +4,7 @@ import { guideArticles } from '@/data/guides';
 import { guideUiData } from '@/data/multilingualEducational';
 import { BookOpen, Clock, Tag, ArrowRight, Sparkles } from 'lucide-react';
 import type { Metadata } from 'next';
+import { getLocalizedAlternates } from '@/lib/seo';
 
 export async function generateMetadata({
   params
@@ -16,6 +17,7 @@ export async function generateMetadata({
   return {
     title: `${getLoc(guideUiData.headerTitle)} - Write Hangul`,
     description: getLoc(guideUiData.headerDesc),
+    alternates: getLocalizedAlternates(locale, '/guide'),
   };
 }
 

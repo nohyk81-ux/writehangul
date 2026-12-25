@@ -4,6 +4,7 @@ import { Link } from '@/i18n/routing';
 import { BookOpen, ArrowRight } from 'lucide-react';
 import { alphabetEducationalData } from '@/data/multilingualEducational';
 import type { Metadata } from 'next';
+import { getLocalizedAlternates } from '@/lib/seo';
 
 export async function generateMetadata({
   params
@@ -16,6 +17,7 @@ export async function generateMetadata({
   return {
     title: `${getLoc(alphabetEducationalData.title)} - Write Hangul`,
     description: getLoc(alphabetEducationalData.desc),
+    alternates: getLocalizedAlternates(locale, '/alphabet'),
   };
 }
 
